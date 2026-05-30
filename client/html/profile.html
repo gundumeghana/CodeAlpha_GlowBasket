@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Glow Basket 🌸</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+      <a href="profile.html" class="active-nav">Settings</a>
+    </div>
+  </nav>
+
+  <div class="settings-page">
+    <h2 class="settings-main-title">Settings ⚙️</h2>
+
+    <div class="settings-grid">
+      <div class="settings-card" onclick="showProfile()">
+        <div class="settings-icon">👤</div>
+        <h2>Profile</h2>
+        <p>View & Edit Personal Information</p>
+      </div>
+
+      <div class="settings-card" onclick="showOrders()">
+        <div class="settings-icon">📦</div>
+        <h2>Orders</h2>
+        <p>Track Current Orders</p>
+      </div>
+    </div>
+
+    <div id="profile-section" style="display:none;">
+      <h2>Personal Information</h2>
+      <form id="profile-form">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" disabled>
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="date" id="dob">
+        <input type="text" id="address" placeholder="Address">
+        <input type="text" id="city" placeholder="City">
+        <input type="text" id="state" placeholder="State">
+        <input type="text" id="pincode" placeholder="Pincode">
+        <button class="btn">Save Changes</button>
+        <button type="button" class="btn" onclick="closeProfile()">Close</button>
+      </form>
+    </div>
+
+    <div id="orders-section" style="display:none;">
+      <h2>Track Orders</h2>
+      <p>View all your current orders.</p>
+      <a href="orders.html">
+        <button class="btn">View Orders</button>
+      </a>
+      <br><br>
+      <button type="button" class="btn" onclick="closeOrders()">Close</button>
+    </div>
+
+    <div class="logout-wrapper">
+      <button class="logout-btn-new" onclick="logout()">🚪 Logout</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <h2>Glow Basket 🌸</h2>
+    <p>Beauty made simple ✨</p>
+  </footer>
+
+  <script src="../js/profile.js"></script>
+</body>
+</html>

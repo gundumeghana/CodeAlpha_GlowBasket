@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Glow Basket 🌸</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html" class="active-nav">Cart</a>
+      <a href="profile.html">Settings</a>
+    </div>
+  </nav>
+
+  <section class="cart-container">
+    <h2 class="cart-title">Your Cart 🛒</h2>
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-total">
+      <h2>Total: ₹<span id="total-price">0</span></h2>
+    </div>
+    <br />
+    <button class="btn" onclick="goToCheckout()">Proceed To Checkout</button>
+  </section>
+
+  <footer class="footer">
+    <h2>Glow Basket 🌸</h2>
+    <p>Beauty made simple ✨</p>
+  </footer>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/cart.js"></script>
+</body>
+</html>

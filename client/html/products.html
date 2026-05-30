@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Glow Basket 🌸</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active-nav">Products</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+      <a href="profile.html">Settings</a>
+    </div>
+  </nav>
+
+  <section class="filter-section">
+    <input type="text" id="searchInput" placeholder="Search products..." />
+    <select id="categoryFilter">
+      <option value="All">All Categories</option>
+      <option value="Skincare">Skincare</option>
+      <option value="Makeup">Makeup</option>
+    </select>
+  </section>
+
+  <section class="products-section">
+    <h2 class="section-title">All Products</h2>
+    <div class="products" id="products"></div>
+  </section>
+
+  <footer class="footer">
+    <h2>Glow Basket 🌸</h2>
+    <p>Beauty made simple ✨</p>
+  </footer>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/products.js"></script>
+</body>
+</html>

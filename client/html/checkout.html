@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Glow Basket 🌸</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <div id="nav-auth"></div>
+    </div>
+  </nav>
+
+  <div class="checkout-container">
+    <h1>Checkout 🛍</h1>
+    <form id="checkout-form">
+      <input type="text" id="fullName" placeholder="Full Name" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="address" placeholder="Address" required>
+      <input type="text" id="city" placeholder="City" required>
+      <input type="text" id="state" placeholder="State" required>
+      <input type="text" id="pincode" placeholder="Pincode" required>
+
+      <h3>Payment Method</h3>
+      <label>
+        <input type="radio" name="payment" value="COD" checked> Cash On Delivery
+      </label>
+      <br>
+      <label>
+        <input type="radio" name="payment" value="UPI"> UPI
+      </label>
+      <br>
+      <label>
+        <input type="radio" name="payment" value="Card"> Card
+      </label>
+      <br><br>
+
+      <button class="btn">Place Order</button>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <h2>Glow Basket 🌸</h2>
+    <p>Beauty made simple ✨</p>
+  </footer>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/checkout.js"></script>
+</body>
+</html>
